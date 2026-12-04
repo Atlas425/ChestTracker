@@ -9,7 +9,7 @@ import red.jackf.UpdateDependenciesTask
 
 plugins {
     id("maven-publish")
-    id("net.fabricmc.fabric-loom") version "1.15-SNAPSHOT"
+    id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT"
     id("com.github.breadmoirai.github-release") version "2.5.2"
     id("org.ajoberstar.grgit") version "5.3.0"
     id("io.github.klahap.dotenv") version "1.1.3"
@@ -45,6 +45,13 @@ base {
 }
 
 repositories {
+    // Locally built Where Is It / JackFredLib (publishToMavenLocal)
+    mavenLocal {
+        content {
+            includeGroupAndSubgroups("red.jackf")
+        }
+    }
+
     // Mod Menu, EMI
     maven {
         name = "TerraformersMC"
@@ -175,7 +182,7 @@ loom {
     log4jConfigs.from(file("log4j2.xml"))
 
     runConfigs.configureEach {
-        this.programArgs.addAll("--username JackFred".split(" "))
+        this.programArgs("--username", "JackFred")
     }
 
     accessWidenerPath.set(file("src/client/resources/chesttracker.accesswidener"))

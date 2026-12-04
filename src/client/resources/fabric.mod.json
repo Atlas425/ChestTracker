@@ -13,8 +13,8 @@
   ],
   "contact": {
     "homepage": "https://modrinth.com/mod/chest-tracker-port",
-    "sources": "https://github.com/ponuing/ChestTracker",
-    "issues": "https://github.com/ponuing/ChestTracker/issues"
+    "sources": "https://github.com/Atlas425/ChestTracker",
+    "issues": "https://github.com/Atlas425/ChestTracker/issues"
   },
   "license": "LGPL-3.0-only",
   "icon": "assets/chesttracker/icon.png",

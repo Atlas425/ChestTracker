@@ -1,3 +1,16 @@
+> **Atlas425 fork, branch `26.3`** - Chest Tracker for Minecraft 26.3 (Fabric).
+>
+> Upstream [JackFred2/ChestTracker](https://github.com/JackFred2/ChestTracker) is archived. This branch is based on
+> [ponuing's unofficial port](https://github.com/ponuing/ChestTracker) (branch `26.3`, LGPL-3.0), which did the actual
+> 26.x porting work; credit for that goes to ponuing and contributors (e.g. r13ard). Changes in this fork are build/toolchain
+> updates (Loom 1.19, Gradle 9.8.2, Fabric Loader 0.20.1, Fabric API 0.168.0+26.3, current Jade/ShulkerBoxTooltip/ModMenu)
+> and building Where Is It / JackFredLib from source instead of ponuing's GitHub Packages.
+>
+> **Building:** Where Is It and JackFredLib are resolved from `mavenLocal()` first. Build them with Java 25:
+> 1. `ponuing/JackFredLib` branch `26.3`: `NEW_TAG=v0.10.6+26.3 ./gradlew publishToMavenLocal`
+> 2. [`Atlas425/WhereIsIt`](https://github.com/Atlas425/WhereIsIt) branch `26.3`: `NEW_TAG=v2.7.5.2+26.3 ./gradlew publishToMavenLocal`
+> 3. This repo: `./gradlew build` -> `build/libs/chesttracker-*.jar` (embeds Where Is It, JackFredLib and Searchables).
+
 # Chest Tracker (Unofficial port)
 ---
 ## **Unofficial port** for new versions Minecraft, as the original author hasn't updated the mod for a long time. [Original Mod](https://modrinth.com/mod/chest-tracker).
